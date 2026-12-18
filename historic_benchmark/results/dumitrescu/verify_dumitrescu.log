@@ -1,0 +1,5 @@
+  trial 3: authors' code raised NetworkXError: Node 0 is not in the graph.; skipped
+1. egonet/egored features identical to the authors' code on 30 random graphs
+2. RW ring max identical on a deterministic graph (15/60 nodes on rings of length <= 5)
+3a. Libra: all egonet/egored features identical to the authors' CSV (385,100 nodes)
+3b. Libra RW ring max: nodes with a returning walk ours 16,110 vs authors 16,060; zero/non-zero agreement 0.9933; equal value where both > 0: 0.951

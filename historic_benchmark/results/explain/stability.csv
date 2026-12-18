@@ -1,0 +1,2 @@
+alerts,same top group (share),top-5 variables overlap (mean Jaccard),global variable ranking (Spearman)
+1103,0.9937,0.6258,0.9722

@@ -1,0 +1,7 @@
+model,features,precision_mean,precision_std,recall_mean,recall_std,f1_mean,f1_std,pr_auc_mean,pr_auc_std,f1_val_thr_mean,f1_val_thr_std,recall_at_0_5pct_mean,recall_at_0_5pct_std,val_pr_auc_mean,val_pr_auc_std,micro_f1_mean,micro_f1_std
+LR,LF+NE,0.5,,0.001,,0.001,,0.135,,0.23,,0.398,,0.054,,0.998,
+RF,LF+NE,0.908,,0.037,,0.07,,0.245,,0.314,,0.472,,0.134,,0.998,
+MLP,LF+NE,0.0,,0.0,,0.0,,0.02,,0.057,,0.104,,0.006,,0.998,
+LR,AF+NE,0.769,,0.006,,0.012,,0.152,,0.216,,0.372,,0.067,,0.998,
+RF,AF+NE,0.934,,0.035,,0.068,,0.29,,0.345,,0.504,,0.187,,0.998,
+MLP,AF+NE,0.0,,0.0,,0.0,,0.018,,0.053,,0.097,,0.007,,0.998,

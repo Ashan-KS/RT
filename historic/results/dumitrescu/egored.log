@@ -1,0 +1,45 @@
+=== scenario egored, 10 IF runs ===
+        id_source  id_destination  ...  nr_alerts  nr_reports
+0               0          349867  ...          0           0
+1               0          351343  ...          0           0
+2               0          350363  ...          0           0
+3               0          349658  ...          0           0
+4               1          351895  ...          0           0
+...           ...             ...  ...        ...         ...
+597160     385079          193633  ...          0           0
+597161     385081          356492  ...          0           0
+597162     385086          240249  ...          0           0
+597163     385091          233659  ...          0           0
+597164     385097          346855  ...          0           0
+
+[597165 rows x 6 columns]
+IF run 0 time: 10.64
+IF run 1 time: 10.59
+IF run 2 time: 10.68
+IF run 3 time: 10.66
+IF run 4 time: 10.79
+IF run 5 time: 10.63
+IF run 6 time: 10.70
+IF run 7 time: 10.73
+IF run 8 time: 10.70
+IF run 9 time: 10.57
+
+Statistics for ALERTS
+Number of anomalous nodes: 600
+Weighted number of anomalies: 1034
+True positives detected in first 0.1 0.2 0.5 1 % anomalies
+0.4030 0.5103 0.6551 0.7419 
+TPR AUC in first 1 100 % anomalies
+0.6025 0.9844 
+/Users/ashan/Code/RT/historic/external/dumitrescu/main.py:224: UserWarning: Matplotlib is currently using agg, which is a non-GUI backend, so cannot show the figure.
+  plt.show()
+
+Same statistics for REPORTS
+Number of anomalous nodes: 15
+Weighted number of anomalies: 22
+True positives detected in first 0.1 0.2 0.5 1 % anomalies
+0.3227 0.4455 0.6818 0.7818 
+TPR AUC in first 1 100 % anomalies
+0.6038 0.9906 
+/Users/ashan/Code/RT/historic/external/dumitrescu/main.py:249: UserWarning: Matplotlib is currently using agg, which is a non-GUI backend, so cannot show the figure.
+  plt.show()

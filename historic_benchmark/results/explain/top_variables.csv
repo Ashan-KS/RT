@@ -1,0 +1,16 @@
+variable,group,"mean |value|, flagged"
+type=ACH,transaction,2.3507
+sender_credit_type=ACH_max,sender in,0.98
+amount_usd,transaction,0.6836
+sender_debit_type=ACH_max,sender out,0.2915
+type=Cheque,transaction,0.2371
+sender_credit_type=ACH_total,sender in,0.2353
+sender_debit_type=Cheque_max,sender out,0.2245
+receiver_credit_type=ACH_max,receiver in,0.221
+sender_credit_currency=Euro_max,sender in,0.1549
+amount_received,transaction,0.1503
+receiver_credit_type=ACH_total,receiver in,0.1428
+type=Credit Card,transaction,0.1405
+sender_credit_type=ACH_count,sender in,0.1349
+sender_debit_type=Cheque_total,sender out,0.1278
+sender_debit_type=Credit Card_max,sender out,0.112

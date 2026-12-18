@@ -1,0 +1,25 @@
+# Environment for Feedzai's official code of Lorenz et al. (2020), commit 834b9ad.
+# The repo itself pins Python 3.7.5 (Intel-only builds). This is the nearest native Apple-silicon build of the
+# May-2020 stack: scikit-learn 0.23.2 and pyod 0.8.0 are from mid-2020. XGBoost 1.6.2 is the oldest version
+# with an Apple-silicon wheel; it is only used for the supervised baseline (Section 4.1).
+# libcxx<13 is needed: scipy 1.5 crashes against newer libc++ on macOS.
+# Create with:  mamba env create -p ../external/.venv-lorenz -f ../official_runs/setup/environment-lorenz.yml
+channels:
+  - conda-forge
+dependencies:
+  - python=3.8
+  - scikit-learn=0.23.2
+  - numpy=1.19
+  - pandas=1.1.4
+  - scipy=1.5
+  - matplotlib=3.3
+  - seaborn=0.11
+  - networkx=2.5
+  - statsmodels=0.12
+  - numba=0.53
+  - libcxx<13
+  - joblib
+  - pip
+  - pip:
+      - pyod==0.8.0
+      - xgboost==1.6.2

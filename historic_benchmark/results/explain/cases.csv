@@ -1,0 +1,4 @@
+case,test_row,laundering,score,base log-odds,transaction,sender out,sender in,receiver out,receiver in,reasons
+caught laundering (highest score),783722,1,0.9989,-3.209,4.499,1.384,3.005,0.241,1.212,"type=ACH = 1 (+2.68) | sender_credit_type=ACH_max = 16,975 (+1.19) | amount_usd = 16,975 (+0.91)"
+false alarm (highest-scored normal),863724,0,0.9947,-3.209,4.099,1.179,2.478,0.132,0.666,"type=ACH = 1 (+2.46) | sender_credit_type=ACH_max = 18,756 (+1.26) | amount_usd = 17,681 (+0.80)"
+missed laundering (median score below the cutoff),769213,1,0.4449,-3.209,3.606,-1.692,1.253,0.381,-0.565,"sender_debit_type=Cheque_max = 2,811 (-0.38) | sender_debit_type=Cheque_total = 14,915 (-0.27) | sender_debit_type=Cheque_count = 9 (-0.22)"

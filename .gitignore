@@ -1,0 +1,7 @@
+# data and caches are downloaded or rebuilt (see each folder's README)
+**/data/
+**/checkpoints/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

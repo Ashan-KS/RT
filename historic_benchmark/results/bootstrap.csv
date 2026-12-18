@@ -1,0 +1,11 @@
+row,scores,pr_auc,ci_lo,ci_hi,diff_vs_multi_gin,diff_ci_lo,diff_ci_hi,vs_multi_gin
+"Weber tree: RF, AF",all_features_RF_AF_seed0,0.2685,0.2456,0.2906,-0.3472,-0.373,-0.3187,behind
+"Weber linear: LR, AF+NE",seed0_LR_AF+NE_seed0,0.1521,0.1363,0.1713,-0.4636,-0.4874,-0.4352,behind
+Weber graph: Skip-GCN,gcn_Skip-GCN_seed2,0.2628,0.2394,0.2872,-0.3529,-0.3784,-0.3227,behind
+Lorenz: ABOD,lorenz_ABOD_seed0,0.0036,0.0033,0.0039,-0.6121,-0.6345,-0.5878,behind
+Jullum: XGBoost,jullum_XGB_seed0,0.6158,0.592,0.6386,0.0001,-0.0195,0.0234,level
+"Dumitrescu: Isolation Forest, egored",dumitrescu_egored_seed0,0.0027,0.0025,0.003,-0.613,-0.6354,-0.5886,behind
+Liu: sequence matching (paper),liu_paper_seed2,0.0678,0.0551,0.0831,-0.5479,-0.5691,-0.523,behind
+"Multi-GIN + EU (05b, best seed by validation)",multi_gin_05b_best.npy,0.6157,0.5913,0.638,,,,–
+XGBoost + GFP,no saved test scores,,,,,,,–
+LightGBM + GFP,no saved test scores,,,,,,,–

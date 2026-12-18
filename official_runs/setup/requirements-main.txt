@@ -1,0 +1,16 @@
+# Main environment: Python 3.13. The notebook and all our own code run in it. Direct dependencies only, pinned to the
+# versions the results were produced with; pip/uv resolves the rest.
+torch==2.15.0
+torch-geometric==2.8.1
+scikit-learn==1.9.1
+numpy==2.5.5
+pandas==3.1.2
+matplotlib==3.11.2
+tabulate==0.10.0     # pandas .to_markdown() for the reports
+pyod==3.6.9          # independent check of Lorenz et al. 2020 (lorenz_report.py)
+# Notebook (historic.ipynb)
+nbformat==5.11.1
+nbconvert==7.17.2
+nbclient==0.11.0
+ipykernel==7.4.0
+jupyter-core==5.9.1

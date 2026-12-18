@@ -1,0 +1,5 @@
+alpha,rule,candidate_share,val_pr_auc,val_recall_at_0_5pct,chosen
+0.8,mean,0.46867,0.00907,0.11197,False
+0.8,max,0.46867,0.0251,0.21429,False
+0.9,mean,0.26659,0.00513,0.07046,False
+0.9,max,0.26659,0.02602,0.19015,True

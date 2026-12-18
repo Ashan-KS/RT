@@ -1,0 +1,3 @@
+rule,val_pr_auc,chosen
+max,0.0017185511010266176,True
+mean,0.0016568387647836165,False

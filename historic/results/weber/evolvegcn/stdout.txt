@@ -1,0 +1,38 @@
+/Users/ashan/Code/RT/historic_weber2019/external/EvolveGCN/utils.py:136: YAMLLoadWarning: calling yaml.load() without Loader=... is deprecated, as the default Loader is unsafe. Please read https://msg.pyyaml.org/load for full details.
+  data = yaml.load(args.config_file)
+use CUDA: False - device: cpu
+MPI backend not preset. Set process rank to 0 (out of 1)
+Dataset splits sizes:  train 23 dev 6 test 15
+CLS num_feats 256
+Log file: log/log_elliptic_temporal_node_cls_egcn_o_20261204221223_r0.log
+### w0) ep 6 - Best valid measure:0.4762320104666376
+### w0) ep 7 - Best valid measure:0.5207161125319693
+### w0) ep 9 - Best valid measure:0.5671282360024081
+/Users/ashan/Code/RT/historic_weber2019/external/EvolveGCN/utils.py:136: YAMLLoadWarning: calling yaml.load() without Loader=... is deprecated, as the default Loader is unsafe. Please read https://msg.pyyaml.org/load for full details.
+  data = yaml.load(args.config_file)
+use CUDA: False - device: cpu
+MPI backend not preset. Set process rank to 0 (out of 1)
+Dataset splits sizes:  train 23 dev 6 test 15
+CLS num_feats 256
+Log file: log/log_elliptic_temporal_node_cls_egcn_o_20261204223304_r0.log
+### w0) ep 6 - Best valid measure:0.4762320104666376
+### w0) ep 7 - Best valid measure:0.5207161125319693
+### w0) ep 9 - Best valid measure:0.5671282360024081
+### w0) ep 19 - Best valid measure:0.5711123408965135
+### w0) ep 23 - Best valid measure:0.5738396624472574
+### w0) ep 24 - Best valid measure:0.7277856135401974
+### w0) ep 33 - Best valid measure:0.7412451361867705
+### w0) ep 45 - Best valid measure:0.7512339585389931
+### w0) ep 47 - Best valid measure:0.7601023017902814
+### w0) ep 48 - Best valid measure:0.7621009268795056
+### w0) ep 55 - Best valid measure:0.7634237107921319
+### w0) ep 56 - Best valid measure:0.7802083333333334
+### w0) ep 84 - Best valid measure:0.784354091610911
+### w0) ep 86 - Best valid measure:0.7927736450584485
+### w0) ep 105 - Best valid measure:0.8157223072996427
+### w0) ep 127 - Best valid measure:0.8241869918699187
+### w0) ep 197 - Best valid measure:0.8265802269043762
+### w0) ep 221 - Best valid measure:0.8287895310796074
+### w0) ep 238 - Best valid measure:0.8358509566968781
+### w0) ep 339 - Early stop.
+log written to: log/log_elliptic_temporal_node_cls_egcn_o_20261204223304_r0.log   [added manually 2026-12-05: run ended normally (early stop) at 05:58; wrapper script had been killed, so it never printed this]

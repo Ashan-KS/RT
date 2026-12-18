@@ -1,0 +1,6 @@
+group,"mean |value|, flagged","mean |value|, missed laundering",top group of a flagged alert (share)
+transaction,3.7216,2.4887,0.9873
+sender out,0.7844,0.7215,0.0009
+sender in,1.793,0.6166,0.0118
+receiver out,0.2072,0.1476,0.0
+receiver in,0.7697,0.5325,0.0

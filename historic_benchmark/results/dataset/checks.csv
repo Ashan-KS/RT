@@ -1,0 +1,8 @@
+check,ours,expected
+Transactions,5078345,5078345
+Laundering transactions,5177,5177
+Train (days 0-5),3248921,3248921
+Validation (days 6-7),965524,965524
+Test (days 8-17),863900,863900
+Graph edges that point back in time,0,0
+Graph edges that cross a day,0,0

@@ -1,0 +1,9 @@
+# Environment for the official code of Dumitrescu, Baltoiu & Budulan (2022), dated January 2022.
+# Pinned to the early-2022 stack. The code calls nx.info(), which networkx 3.0 removed.
+networkx==2.6.3
+pyod==0.9.7
+scikit-learn==1.0.2
+pandas==1.4.0
+numpy==1.22.1
+scipy==1.8.0
+matplotlib==3.5.1

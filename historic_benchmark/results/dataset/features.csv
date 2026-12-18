@@ -1,0 +1,60 @@
+group,column
+LF,log_amt_recv
+LF,log_amt_paid
+LF,fmt_ACH
+LF,fmt_Bitcoin
+LF,fmt_Cash
+LF,fmt_Cheque
+LF,fmt_Credit Card
+LF,fmt_Reinvestment
+LF,fmt_Wire
+LF,recv_Australian Dollar
+LF,recv_Bitcoin
+LF,recv_Brazil Real
+LF,recv_Canadian Dollar
+LF,recv_Euro
+LF,recv_Mexican Peso
+LF,recv_Ruble
+LF,recv_Rupee
+LF,recv_Saudi Riyal
+LF,recv_Shekel
+LF,recv_Swiss Franc
+LF,recv_UK Pound
+LF,recv_US Dollar
+LF,recv_Yen
+LF,recv_Yuan
+LF,paid_Australian Dollar
+LF,paid_Bitcoin
+LF,paid_Brazil Real
+LF,paid_Canadian Dollar
+LF,paid_Euro
+LF,paid_Mexican Peso
+LF,paid_Ruble
+LF,paid_Rupee
+LF,paid_Saudi Riyal
+LF,paid_Shekel
+LF,paid_Swiss Franc
+LF,paid_UK Pound
+LF,paid_US Dollar
+LF,paid_Yen
+LF,paid_Yuan
+history,s_out_cnt
+history,s_in_cnt
+history,s_out_mean
+history,s_in_mean
+history,s_out_std
+history,s_in_std
+history,s_out_max
+history,s_in_max
+history,s_out_min
+history,s_in_min
+history,r_out_cnt
+history,r_in_cnt
+history,r_out_mean
+history,r_in_mean
+history,r_out_std
+history,r_in_std
+history,r_out_max
+history,r_in_max
+history,r_out_min
+history,r_in_min
